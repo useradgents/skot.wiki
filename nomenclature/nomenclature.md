@@ -1,0 +1,1 @@
+La plupart des elements fournient pas le Framework Skot sont prefixé
